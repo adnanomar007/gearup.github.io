@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FixGo - Roadside Assistance</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#020617;
+}
+
+header h1{
+color:#facc15;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#facc15;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:url("https://images.unsplash.com/photo-1514316454349-750a7fd3da3a") center/cover;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+color:#e2e8f0;
+}
+
+.btn{
+margin-top:20px;
+padding:15px 30px;
+background:#facc15;
+color:black;
+border:none;
+font-size:18px;
+cursor:pointer;
+border-radius:8px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#fde047;
+transform:scale(1.05);
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:50px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#facc15;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+padding:60px 20px;
+background:#020617;
+}
+
+.contact h2{
+font-size:30px;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:20px;
+color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FixGo</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Instant Roadside Help, Anywhere</h2>
+
+<p>Get help for your vehicle in minutes. Fast, reliable, and on-demand.</p>
+
+<button class="btn">Get Help Now</button>
+
+</section>
+
+
+<section class="services">
+
+<div class="card">
+<h3>🚗 Ride Booking</h3>
+<p>Book a ride instantly like Uber.</p>
+</div>
+
+<div class="card">
+<h3>⛽ Petrol Delivery</h3>
+<p>Fuel delivered to your location anytime.</p>
+</div>
+
+<div class="card">
+<h3>🛞 Puncture Repair</h3>
+<p>Quick tyre repair wherever you are.</p>
+</div>
+
+<div class="card">
+<h3>🔋 EV Charging</h3>
+<p>Find or request EV charging on the go.</p>
+</div>
+
+</section>
+
+
+<section class="contact">
+
+<h2>Need Help Now?</h2>
+
+<p>Call us or request help through the app.</p>
+
+<button class="btn">Request Assistance</button>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 FixGo. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>
